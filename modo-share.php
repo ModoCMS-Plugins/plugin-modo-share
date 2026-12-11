@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Modo Share
  * Description: Przyjazne prywatności przyciski udostępniania — Facebook, X, LinkedIn, WhatsApp, Telegram, e-mail i kopiowanie linku. Bez skryptów firm trzecich.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: multicolor-rgb
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-share
@@ -15,7 +15,7 @@
 declare(strict_types=1);
 
 if (!defined('MODO_SHARE_VERSION')) {
-    define('MODO_SHARE_VERSION', '1.0.0');
+    define('MODO_SHARE_VERSION', '1.0.1');
     define('MODO_SHARE_ID', 'modo-share');
     define('MODO_SHARE_DIR', __DIR__);
 }
@@ -230,6 +230,12 @@ if (!class_exists('ModoShare')) {
         public static function t(string $key, array $args = []): string
         {
             return ModoShare_I18n::t($key, $args);
+        }
+
+        /** @param array<int,string|int|float> $args */
+        public static function e(string $key, array $args = []): void
+        {
+            echo htmlspecialchars(self::t($key, $args), ENT_QUOTES, 'UTF-8');
         }
     }
 }

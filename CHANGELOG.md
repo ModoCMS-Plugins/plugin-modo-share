@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 – 2026-12-11
+
+- Fixed a fatal error (`Call to undefined method ModoShare::e()`) that left the
+  admin settings page empty.
+
 ## 1.0.0 – 2026-12-11
 
 - First public release.
