@@ -1,0 +1,56 @@
+.msh-admin .msh-settings,
+.msh-admin .msh-help {
+    padding: 20px;
+    max-width: 860px;
+    margin-bottom: 16px;
+}
+
+.msh-admin h2 {
+    margin: 0 0 14px;
+    font-size: 15px;
+}
+
+.msh-admin .msh-checks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin: 8px 0;
+}
+
+.msh-admin .msh-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 6px 0;
+}
+
+.msh-admin .msh-check input {
+    margin-top: 3px;
+}
+
+.msh-admin .msh-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.msh-admin .msh-actions {
+    margin-top: 12px;
+}
+
+.msh-admin .msh-help pre {
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--bg-main, #f8fafc);
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    overflow-x: auto;
+    font-size: 12px;
+}
+
+@media (max-width: 720px) {
+    .msh-admin .msh-grid {
+        grid-template-columns: 1fr;
+    }
+}

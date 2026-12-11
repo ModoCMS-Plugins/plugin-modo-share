@@ -1,0 +1,74 @@
+.modo-share {
+    --msh-accent: #2563eb;
+    --msh-border: rgba(15, 23, 42, .14);
+    margin: 1rem 0;
+    padding: .9rem 1rem;
+    border: 1px solid var(--msh-border);
+    border-radius: 12px;
+    background: rgba(148, 163, 184, .06);
+}
+
+.modo-share__label {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: #64748b;
+}
+
+.modo-share__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+}
+
+.modo-share__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .45rem .7rem;
+    border: 1px solid var(--msh-border);
+    border-radius: 9px;
+    background: transparent;
+    color: inherit;
+    text-decoration: none;
+    font-size: .85rem;
+    line-height: 1.3;
+    cursor: pointer;
+}
+
+.modo-share__btn:hover,
+.modo-share__btn:focus-visible {
+    border-color: var(--msh-accent);
+    color: var(--msh-accent);
+    background: rgba(37, 99, 235, .06);
+}
+
+.modo-share__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.25rem;
+    font-weight: 800;
+}
+
+.modo-share--icons .modo-share__text {
+    display: none;
+}
+
+.modo-share--icons .modo-share__btn {
+    min-width: 2.4rem;
+    justify-content: center;
+    padding: .5rem;
+}
+
+@media (max-width: 480px) {
+    .modo-share {
+        padding: .8rem;
+    }
+
+    .modo-share__btn {
+        font-size: .8rem;
+    }
+}
